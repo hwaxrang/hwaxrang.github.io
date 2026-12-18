@@ -53,6 +53,11 @@
 
         publicationsList.appendChild(item);
       });
+
+      const hasManuscripts = manuscriptsList.childElementCount > 0;
+      document.querySelectorAll('#manuscripts, .quick-nav a[href="#manuscripts"]').forEach(function (element) {
+        element.hidden = !hasManuscripts;
+      });
     });
   </script>
 </head>
@@ -82,7 +87,7 @@
 
           <nav class="quick-nav" aria-label="Quick navigation">
             <a href="#about">About</a>
-            <a href="#manuscripts">Manuscripts</a>
+            <a href="#manuscripts" hidden>Manuscripts</a>
             <a href="#publications">Publications</a>
             <a href="#cv">CV</a>
             <a href="#contact">Contact</a>
@@ -110,7 +115,7 @@
           </div>
         </section>
 
-        <section id="manuscripts">
+        <section id="manuscripts" hidden>
           <h1>Manuscripts</h1>
           <div id="manuscripts-list" class="publication-list"></div>
         </section>
