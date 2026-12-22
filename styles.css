@@ -375,14 +375,12 @@ h3 {
   background: linear-gradient(180deg, rgba(255, 255, 255, 0.78), rgba(245, 240, 231, 0.72));
 }
 
-.cv-download-card {
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
+.cv-download-card .cv-entry:first-of-type p {
+  margin: 0 0 14px;
 }
 
-.cv-download-card .button {
-  width: fit-content;
+.cv-download-card .inline-link {
+  text-decoration: underline;
 }
 
 .cv-entry {
